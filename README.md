@@ -11,7 +11,6 @@ Beginner in IT automation, based in Warsaw, Poland. I'm learning programming ste
 - **Telegram bot for OLX listings** — monitors listings and sends only the ones that match my criteria
 - **Automation bots** — small personal bots that save time on routine tasks
 - **[Literki](https://sermosk97-ops.github.io/Literki/)** — an educational website I built for my child to learn Polish letters through play (HTML/CSS/JS, GitHub Pages)
-- **@polishpoetry1** — an Instagram page where classic Polish poetry meets modern beats, produced with an AI content pipeline
 
 ## Background
 - WordPress / PHP website work
